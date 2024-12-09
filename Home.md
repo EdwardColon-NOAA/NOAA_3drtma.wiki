@@ -20,17 +20,29 @@ set linking and executable build switches
 #build switches
 
 export BUILD_rtma_links=yes
+
 export BUILD_rtma_wrfpost=yes
+
 export BUILD_rtma_wrfarw=yes
+
 export BUILD_rtma_gsi=yes
+
 export BUILD_rtma_process_cloud=yes
+
 export BUILD_rtma_process_mosaic=yes
+
 export BUILD_rtma_process_lightning=yes
+
 export BUILD_rtma_sndp=yes
+
 export BUILD_rtma_wrfbufr_conus=yes
+
 export BUILD_rtma_wrfbufr_alaska=yes
+
 export BUILD_rtma_stnmlist=yes
+
 export BUILD_rtma_smartinit=yes
+
 export BUILD_rtma_minmax=yes
 
 They should all be "yes" for the first build
