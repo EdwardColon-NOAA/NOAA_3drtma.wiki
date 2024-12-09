@@ -8,6 +8,7 @@ git clone -b feature/3DRTMA.v01 https://github.com/EdwardColon-NOAA/NOAA_3drtma
 cd NOAA_3drtma/workflow
 
 vi rtma3d_pbspro_conus.xml
+
 <ENTITY USER           "first.last"> <----update user name
 
 cd NOAA_3drtma/sorc
