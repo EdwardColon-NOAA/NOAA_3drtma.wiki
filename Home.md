@@ -12,6 +12,7 @@ vi rtma3d_pbspro_conus.xml
 <ENTITY USER           "first.last"> <----update user name
 
 cd NOAA_3drtma/sorc
+
 vi build_rtma_all.sh
 
 set linking and executable build switches
